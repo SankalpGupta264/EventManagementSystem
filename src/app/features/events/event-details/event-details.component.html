@@ -1,0 +1,58 @@
+<div class="page-container">
+
+  <mat-card *ngIf="event">
+
+    <h2>Event Details</h2>
+
+    <div class="details-grid">
+
+      <p><strong>Name:</strong> {{ event.name }}</p>
+
+      <p><strong>Venue:</strong> {{ event.venue }}</p>
+
+      <p><strong>Date:</strong>
+        {{ event.eventDate | date }}
+      </p>
+
+      <p><strong>Status:</strong>
+        {{ event.status }}
+      </p>
+
+      <p><strong>Client ID:</strong>
+        {{ event.clientId }}
+      </p>
+
+      <p><strong>Event Type ID:</strong>
+        {{ event.eventTypeId }}
+      </p>
+
+      <p><strong>Price ID:</strong>
+        {{ event.priceId }}
+      </p>
+
+    </div>
+
+    <div class="actions">
+
+      <button
+        mat-raised-button
+        color="primary"
+        (click)="editEvent()">
+
+        Edit
+
+      </button>
+
+      <button
+        mat-stroked-button
+        (click)="goBack()">
+
+        Back
+
+      </button>
+
+    </div>
+
+  </mat-card>
+
+</div>

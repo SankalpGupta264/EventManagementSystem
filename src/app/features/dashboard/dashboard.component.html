@@ -1,0 +1,83 @@
+<div class="page-container">
+
+  <h1>Dashboard</h1>
+
+  <div class="stats-grid">
+
+    <mat-card class="stat-card">
+      <h3>Total Events</h3>
+      <h2>{{ stats?.totalEvents }}</h2>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <h3>Total Clients</h3>
+      <h2>{{ stats?.totalClients }}</h2>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <h3>Total Crews</h3>
+      <h2>{{ stats?.totalCrews }}</h2>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <h3>Total Revenue</h3>
+      <h2>₹ {{ stats?.totalRevenue }}</h2>
+    </mat-card>
+
+  </div>
+
+  <div class="section">
+
+    <mat-card>
+
+      <h2>Recent Events</h2>
+
+      <mat-divider></mat-divider>
+
+      <div
+        class="event-row"
+        *ngFor="let event of recentEvents">
+
+        <strong>{{ event.name }}</strong>
+
+        <span>{{ event.client }}</span>
+
+        <span>{{ event.date }}</span>
+
+      </div>
+
+    </mat-card>
+
+  </div>
+
+  <div class="section">
+
+    <mat-card>
+
+      <h2>Upcoming Payments</h2>
+
+      <mat-divider></mat-divider>
+
+      <div
+        class="payment-row"
+        *ngFor="let payment of upcomingPayments">
+
+        <strong>{{ payment.client }}</strong>
+
+        <span>₹ {{ payment.amount }}</span>
+
+        <span>{{ payment.dueDate }}</span>
+
+      </div>
+
+    </mat-card>
+
+  </div>
+
+</div>
+<div class="section">
+
+  <app-report-dashboard>
+  </app-report-dashboard>
+
+</div>

@@ -1,0 +1,45 @@
+<div class="page-container">
+
+  <mat-card *ngIf="report">
+
+    <h2>Report Details</h2>
+
+    <div class="details-grid">
+
+      <p>
+        <strong>Title:</strong>
+        {{ report.title }}
+      </p>
+
+      <p>
+        <strong>Category:</strong>
+        {{ report.category }}
+      </p>
+
+      <p>
+        <strong>Generated Date:</strong>
+        {{ report.generatedDate | date }}
+      </p>
+
+      <p>
+        <strong>Description:</strong>
+        {{ report.description }}
+      </p>
+
+    </div>
+
+    <div class="actions">
+
+      <button
+        mat-stroked-button
+        (click)="goBack()">
+
+        Back
+
+      </button>
+
+    </div>
+
+  </mat-card>
+
+</div>
