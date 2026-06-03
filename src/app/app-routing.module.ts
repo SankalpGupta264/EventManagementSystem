@@ -28,6 +28,7 @@ import { LoginComponent } from './features/auth/login/login.component';
 import { AuthGuard } from './core/guards/auth.guard';
 
 const routes: Routes = [
+  { path: 'login', component: LoginComponent },
   {
     path: '',
     component: DashboardLayoutComponent,
@@ -63,7 +64,10 @@ const routes: Routes = [
       // { path: 'reports', component: ReportDashboardComponent },
       { path: 'reports', component: ReportListComponent },
       { path: 'reports/details/:id', component: ReportDetailsComponent },
-      { path: 'login', component: LoginComponent },
+      {
+        path: '**',
+        redirectTo: 'login'
+      }
     ]
   }
 ];
