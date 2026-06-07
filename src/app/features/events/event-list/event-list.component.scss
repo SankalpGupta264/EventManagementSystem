@@ -27,3 +27,16 @@ table {
 .mat-column-actions {
   width: 220px;
 }
+
+.action-buttons-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.mat-column-actions {
+  width: 240px;
+  white-space: nowrap;
+}

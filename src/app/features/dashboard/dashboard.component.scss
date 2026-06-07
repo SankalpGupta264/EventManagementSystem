@@ -33,7 +33,12 @@
 .payment-row {
   display: flex;
   justify-content: space-between;
-  padding: 16px 0;
+  padding: 16px 16px;
+}
+
+.table-header {
+  padding-left : 8px;
+  padding-top : 8px;
 }
 
 mat-divider {

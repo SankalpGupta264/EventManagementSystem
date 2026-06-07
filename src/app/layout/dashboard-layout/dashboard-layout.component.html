@@ -2,8 +2,8 @@
 
   <mat-sidenav
     #sidenav
-    mode="side"
-    opened
+    [mode]="isMobile ? 'over' : 'side'"
+    [opened]="!isMobile"
     class="sidebar">
 
     <app-sidebar></app-sidebar>

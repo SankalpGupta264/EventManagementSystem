@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { AuthService } from '../../core/services/auth.service';
+import { LayoutService } from '../../core/services/layout.service';
 
 @Component({
   selector: 'app-navbar',
@@ -9,10 +10,15 @@ import { AuthService } from '../../core/services/auth.service';
 export class NavbarComponent {
 
   constructor(
-    public authService: AuthService
+    public authService: AuthService,
+    private layoutService: LayoutService
   ) {}
 
   logout(): void {
     this.authService.logout();
+  }
+
+  toggleSidebar(): void {
+    this.layoutService.toggleSidebar();
   }
 }
