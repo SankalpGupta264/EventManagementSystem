@@ -87,7 +87,7 @@ export class PaymentFormComponent implements OnInit {
     } else {
 
       const newPayment: Payment = {
-        id: Date.now(),
+        id: 4,
         ...this.paymentForm.value
       };
 

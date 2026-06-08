@@ -82,7 +82,7 @@ export class EventTypeFormComponent implements OnInit {
     } else {
 
       const newEventType: EventType = {
-        id: Date.now(),
+        id: 4,
         ...this.eventTypeForm.value
       };
 

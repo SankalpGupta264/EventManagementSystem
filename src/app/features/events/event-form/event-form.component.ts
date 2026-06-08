@@ -92,7 +92,7 @@ export class EventFormComponent implements OnInit {
     } else {
 
       const newEvent: Event = {
-        id: Date.now(),
+        id: 4,
         ...this.eventForm.value
       };
 

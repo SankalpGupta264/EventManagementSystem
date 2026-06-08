@@ -83,7 +83,7 @@ export class PriceFormComponent implements OnInit {
     } else {
 
       const newPrice: Price = {
-        id: Date.now(),
+        id: 4,
         ...this.priceForm.value
       };
 

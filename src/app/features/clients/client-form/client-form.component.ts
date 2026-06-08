@@ -85,7 +85,7 @@ export class ClientFormComponent implements OnInit {
     } else {
 
       const newClient: Client = {
-        id: Date.now(),
+        id: 4,
         ...this.clientForm.value
       };
 

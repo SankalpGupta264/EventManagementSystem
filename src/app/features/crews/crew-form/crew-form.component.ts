@@ -85,7 +85,7 @@ export class CrewFormComponent implements OnInit {
     } else {
 
       const newCrew: Crew = {
-        id: Date.now(),
+        id: 4,
         ...this.crewForm.value
       };
 
