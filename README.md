@@ -1,27 +1,262 @@
-# EventManagementSystem
+# Event Management System
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.0.0.
+## Overview
 
-## Development server
+The Event Management System is a modern web application developed using Angular that helps organizations efficiently manage events, clients, crew members, event categories, pricing plans, payments, and reports from a single platform.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+The application provides a responsive and user-friendly dashboard that enables administrators to monitor event activities, track payments, manage resources, and generate reports. The project follows a modular architecture, making it scalable, maintainable, and ready for backend integration.
 
-## Code scaffolding
+---
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Features
 
-## Build
+### Authentication & Authorization
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+* Login System
+* Route Guards
+* Role-Based Navigation
+* Logout Functionality
 
-## Running unit tests
+### Dashboard
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+* Total Events Summary
+* Total Clients Summary
+* Total Crew Members Summary
+* Revenue Overview
+* Recent Events Section
+* Upcoming Payments Section
+* Reports Overview
 
-## Running end-to-end tests
+### Event Management
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+* Create Event
+* View Event Details
+* Edit Event
+* Delete Event
+* Search Events
 
-## Further help
+### Client Management
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+* Create Client
+* View Client Details
+* Edit Client
+* Delete Client
+* Search Clients
+
+### Crew Management
+
+* Create Crew Member
+* View Crew Details
+* Edit Crew Member
+* Delete Crew Member
+* Search Crew Members
+
+### Event Type Management
+
+* Create Event Type
+* View Event Type Details
+* Edit Event Type
+* Delete Event Type
+* Search Event Types
+
+### Pricing Management
+
+* Create Pricing Plans
+* View Pricing Details
+* Edit Pricing Plans
+* Delete Pricing Plans
+* Search Pricing Plans
+
+### Payment Management
+
+* Create Payments
+* View Payment Details
+* Edit Payments
+* Delete Payments
+* Search Payments
+
+### Reports
+
+* Reports Dashboard
+* Report Listing
+* Report Details View
+* Search Reports
+
+---
+
+## Technologies Used
+
+### Frontend Framework
+
+* Angular
+
+### UI Library
+
+* Angular Material
+
+### Styling
+
+* SCSS
+
+### Programming Language
+
+* TypeScript
+
+### Routing
+
+* Angular Router
+
+### State Management
+
+* Angular Services
+
+### Authentication
+
+* Route Guards
+* Local Storage Authentication
+
+### Responsive Design
+
+* Angular CDK Breakpoint Observer
+* CSS Media Queries
+
+---
+
+## Project Structure
+
+```text
+src/app
+│
+├── core
+│   ├── models
+│   ├── services
+│   └── guards
+│
+├── shared
+│   ├── constants
+│   ├── material
+│   └── components
+│
+├── layout
+│   ├── navbar
+│   ├── sidebar
+│   └── dashboard-layout
+│
+├── features
+│   ├── auth
+│   ├── dashboard
+│   ├── events
+│   ├── clients
+│   ├── crews
+│   ├── event-types
+│   ├── pricing
+│   ├── payments
+│   └── reports
+│
+├── app-routing.module.ts
+└── app.module.ts
+```
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone <repository-url>
+```
+
+### Navigate to Project
+
+```bash
+cd EventManagementSystem
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Application
+
+```bash
+ng serve
+```
+
+Open browser:
+
+```text
+http://localhost:4200
+```
+
+---
+
+## Default Login Credentials
+
+### Administrator
+
+```text
+Username: admin
+Password: admin123
+```
+
+### Manager
+
+```text
+Username: manager
+Password: manager123
+```
+
+---
+
+## Angular Material Components Used
+
+* MatToolbar
+* MatSidenav
+* MatList
+* MatIcon
+* MatButton
+* MatCard
+* MatTable
+* MatFormField
+* MatInput
+* MatSelect
+* MatDatepicker
+* MatSnackBar
+* MatDivider
+* MatDialog
+* MatPaginator
+
+---
+
+## Responsive Features
+
+* Mobile Friendly Layout
+* Collapsible Sidebar
+* Responsive Dashboard Cards
+* Responsive Forms
+* Responsive Tables
+* Adaptive Navigation Menu
+
+---
+
+## Future Enhancements
+
+* Backend API Integration
+* JWT Authentication
+* Role-Based Permissions
+* Email Notifications
+* Event Calendar
+* File Uploads
+* Report Export (PDF/Excel)
+* Real-Time Notifications
+* Dashboard Charts & Analytics
+* Cloud Deployment
+
+---
+
+## Author
+
+Developed as a full-featured Angular Event Management System project following modern frontend architecture and best practices.
