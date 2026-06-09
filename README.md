@@ -164,7 +164,7 @@ src/app
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/SankalpGupta264/EventManagementSystem.git
 ```
 
 ### Navigate to Project
