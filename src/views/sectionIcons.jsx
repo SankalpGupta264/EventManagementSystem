@@ -1,3 +1,4 @@
+import React from 'react';
 import {
   BadgeIndianRupee,
   CalendarDays,
@@ -8,9 +9,8 @@ import {
   Users,
   UserRoundCheck
 } from 'lucide-react';
-import { Section } from '../models/types';
 
-export const sectionIcons: Record<Section, JSX.Element> = {
+export const sectionIcons = {
   dashboard: <LayoutDashboard size={19} />,
   events: <CalendarDays size={19} />,
   clients: <Users size={19} />,

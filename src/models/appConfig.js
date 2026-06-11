@@ -1,11 +1,9 @@
-import { Role, Section, SectionMeta } from './types';
-
-export const menuByRole: Record<Role, Section[]> = {
+export const menuByRole = {
   admin: ['dashboard', 'events', 'clients', 'crews', 'eventTypes', 'pricing', 'payments', 'reports'],
   manager: ['dashboard', 'events', 'clients', 'reports']
 };
 
-export const sectionMeta: Record<Section, SectionMeta> = {
+export const sectionMeta = {
   dashboard: { label: 'Dashboard', description: 'Live event operations overview' },
   events: { label: 'Events', description: 'Plan, edit, and monitor booked events' },
   clients: { label: 'Clients', description: 'Client contact and account records' },
@@ -16,7 +14,7 @@ export const sectionMeta: Record<Section, SectionMeta> = {
   reports: { label: 'Reports', description: 'Business summaries and generated reports' }
 };
 
-export const tableColumns: Record<Section, string[]> = {
+export const tableColumns = {
   dashboard: [],
   events: ['name', 'venue', 'eventDate', 'status'],
   clients: ['name', 'email', 'contactNumber', 'address'],
